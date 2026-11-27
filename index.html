@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ЖЕЛЕЗО.STORE — интернет-магазин комплектующих ПК: видеокарты, процессоры, память, материнские платы и охлаждение.">
+<title>ЖЕЛЕЗО.STORE — комплектующие для ПК</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="pre-logo">ЖЕЛЕЗО<span>.STORE</span></div>
+  <div class="pre-bar"><i></i></div>
+  <div class="pre-text">Загрузка каталога комплектующих</div>
+</div>
+<div id="progress"></div>
+<div id="cursor"></div>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="shop.html">Магазин</a>
+      <a href="shop.html?cat=gpu">Каталог</a>
+      <a href="about.html">О нас</a>
+      <a href="report.html">Отчёт по практике</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+      <a href="cart.html" class="icon-btn" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h9.8l2-8H7M9 20h.01M18 20h.01" stroke-linecap="round"/></svg><span class="cart-count">0</span></a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Главная</a>
+  <a href="shop.html">Магазин</a>
+  <a href="about.html">О нас</a>
+  <a href="report.html">Отчёт по практике</a>
+  <a href="contacts.html">Контакты</a>
+  <a href="cart.html">Корзина</a>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="scanline"></div>
+    <div class="container hero-inner">
+      <div class="hero-kicker"><i></i><span>Интернет-магазин комплектующих · WordPress + WooCommerce</span></div>
+      <h1>
+        <span class="line"><span>Собери</span></span>
+        <span class="line"><span class="outline">свой</span></span>
+        <span class="line"><span class="glitch" data-text="ПК">ПК</span></span>
+      </h1>
+      <p class="hero-desc">Видеокарты, процессоры, память и охлаждение от проверенных производителей. Всё для сборки машины, которая не подведёт в самый ответственный момент.</p>
+      <div class="hero-actions">
+        <a href="shop.html" class="btn"><span>Перейти в каталог</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="report.html" class="btn btn--outline"><span>Отчёт по работе №6</span></a>
+      </div>
+    </div>
+    <div class="hero-meta"><span>Каталог 2026</span><b>15+ позиций</b></div>
+    <div class="hero-scroll"></div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Видеокарты</span><span>Процессоры</span><span>Оперативная память</span><span>SSD NVMe</span><span>Охлаждение</span><span>Блоки питания</span><span>Корпуса</span><span>Периферия</span>
+      <span>Видеокарты</span><span>Процессоры</span><span>Оперативная память</span><span>SSD NVMe</span><span>Охлаждение</span><span>Блоки питания</span><span>Корпуса</span><span>Периферия</span>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><div class="stat-num"><span data-count="15">0</span><small>+</small></div><div class="stat-label">товаров в каталоге</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="8">0</span></div><div class="stat-label">категорий железа</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="2000" data-suffix=" ₽">0</span></div><div class="stat-label">бесплатная доставка от</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="2">0</span><small> способа</small></div><div class="stat-label">оплаты и доставки</div></div>
+    </div>
+  </div>
+
+  <!-- Categories -->
+  <section class="section container">
+    <div class="section-head reveal">
+      <div><div class="section-label">01 / Категории</div><h2 class="section-title">Выбери <em>своё железо</em></h2></div>
+      <p class="section-desc">От процессора до корпуса — всё необходимое для сборки в одном месте. Каждая категория содержит реальные фотографии комплектующих.</p>
+    </div>
+    <div class="cat-grid" id="home-categories"></div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="section section--tight container">
+    <div class="section-head reveal">
+      <div><div class="section-label">02 / Хиты продаж</div><h2 class="section-title">Популярные <em>позиции</em></h2></div>
+      <a href="shop.html" class="btn btn--outline btn--sm"><span>Весь каталог</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="product-grid" id="featured-products"></div>
+  </section>
+
+  <!-- Process -->
+  <section class="section container">
+    <div class="section-head reveal">
+      <div><div class="section-label">03 / Как это работает</div><h2 class="section-title">Четыре шага <em>до сборки</em></h2></div>
+      <p class="section-desc">Простой путь от выбора комплектующих до готового компьютера.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-line"></div><div class="step-num">01</div><h3>Выбери детали</h3><p>Подбери совместимые комплектующие в каталоге с фильтрами по категориям и цене.</p></div>
+      <div class="step reveal" data-delay="1"><div class="step-line"></div><div class="step-num">02</div><h3>Добавь в корзину</h3><p>Собери заказ, указав количество. Сумма и стоимость доставки считаются автоматически.</p></div>
+      <div class="step reveal" data-delay="2"><div class="step-line"></div><div class="step-num">03</div><h3>Оформи заказ</h3><p>Укажи данные, выбери доставку и удобный способ оплаты — банковский перевод или при получении.</p></div>
+      <div class="step reveal" data-delay="3"><div class="step-line"></div><div class="step-num">04</div><h3>Собери ПК</h3><p>Получи посылку, установи комплектующие и наслаждайся производительностью своей машины.</p></div>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="banner-bg"></div>
+    <div class="container banner-inner">
+      <div class="reveal">
+        <div class="section-label">04 / Акция</div>
+        <h2>Апгрейд начинается здесь</h2>
+        <p>Скидки на видеокарты, SSD и оперативную память. Бесплатная доставка для заказов от 2 000 ₽ — собирай мощный ПК без лишних расходов.</p>
+        <a href="shop.html?cat=gpu" class="btn"><span>Смотреть видеокарты</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="big-word" aria-hidden="true">UPGRADE</div>
+  </section>
+
+  <!-- Sale -->
+  <section class="section container">
+    <div class="section-head reveal">
+      <div><div class="section-label">05 / Выгодно</div><h2 class="section-title">Товары <em>со скидкой</em></h2></div>
+      <p class="section-desc">Позиции, у которых изменилась цена. Успей забрать по выгодной стоимости.</p>
+    </div>
+    <div class="product-grid" id="sale-products"></div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a>
+      <p>Интернет-магазин комплектующих ПК. Прототип создан в рамках практической работы №6 на платформе WordPress с WooCommerce.</p>
+      <form class="newsletter" data-toast><input type="email" required placeholder="Ваш e-mail для новостей"><button type="submit">→</button></form>
+    </div>
+    <div><h4>Магазин</h4><ul><li><a href="shop.html">Каталог товаров</a></li><li><a href="shop.html?cat=gpu">Видеокарты</a></li><li><a href="shop.html?cat=cpu">Процессоры</a></li><li><a href="shop.html?cat=ram">Оперативная память</a></li><li><a href="cart.html">Корзина</a></li></ul></div>
+    <div><h4>Информация</h4><ul><li><a href="about.html">О нас</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="report.html">Отчёт по практике</a></li><li><a href="checkout.html">Оформление заказа</a></li></ul></div>
+    <div><h4>Контакты</h4><ul class="footer-contact"><li>Телефон: +7 (3902) 00-11-22</li><li>E-mail: info@jelezo.store</li><li>Адрес: г. Абакан, ул. Некрасова, 16, цокольный этаж</li><li>Режим работы: пн–сб, 9:00–19:00</li></ul></div>
+  </div>
+  <div class="footer-watermark" aria-hidden="true">ЖЕЛЕЗО</div>
+  <div class="container footer-bottom">
+    <span>© 2026 ЖЕЛЕЗО.STORE · Учебный проект · Практическая работа №6</span>
+    <span>Фотографии комплектующих: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></span>
+  </div>
+</footer>
+
+<div class="modal" id="success-modal">
+  <div class="modal-box">
+    <div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div>
+    <h2 id="modal-title">Готово</h2>
+    <p id="modal-text"></p>
+    <button class="btn" data-close-modal><span>Вернуться в магазин</span></button>
+  </div>
+</div>
+<div id="toast-wrap" class="toast-wrap"></div>
+<button id="toTop" aria-label="Наверх">↑</button>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
