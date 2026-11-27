@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Каталог комплектующих ПК: видеокарты, процессоры, память, материнские платы и охлаждение.">
+<title>Каталог — ЖЕЛЕЗО.STORE</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="preloader"><div class="pre-logo">ЖЕЛЕЗО<span>.STORE</span></div><div class="pre-bar"><i></i></div><div class="pre-text">Загрузка каталога комплектующих</div></div>
+<div id="progress"></div><div id="cursor"></div>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a>
+    <nav class="nav">
+      <a href="index.html">Главная</a><a href="shop.html">Магазин</a><a href="shop.html?cat=gpu">Каталог</a>
+      <a href="about.html">О нас</a><a href="report.html">Отчёт по практике</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+      <a href="cart.html" class="icon-btn" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h9.8l2-8H7M9 20h.01M18 20h.01" stroke-linecap="round"/></svg><span class="cart-count">0</span></a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Главная</a><a href="shop.html">Магазин</a><a href="about.html">О нас</a>
+  <a href="report.html">Отчёт по практике</a><a href="contacts.html">Контакты</a><a href="cart.html">Корзина</a>
+</div>
+
+<main>
+  <section class="page-hero" data-label="КАТАЛОГ">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Главная</a><span class="sep">/</span><span>Магазин</span></div>
+      <h1>Каталог товаров</h1>
+      <p>Фильтруйте по категориям и цене, чтобы найти подходящие комплектующие для вашей сборки.</p>
+    </div>
+  </section>
+
+  <div class="container shop-layout">
+    <aside class="filters reveal">
+      <div class="filter-block">
+        <h4>Категории</h4>
+        <div id="category-filters"></div>
+      </div>
+      <div class="filter-block">
+        <h4>Цена до</h4>
+        <input class="price-range" id="price-range" type="range" min="3000" max="70000" step="1000" value="70000">
+        <div class="price-vals"><span>3 000 ₽</span><span id="range-val">70 000 ₽</span></div>
+      </div>
+      <div class="filter-block">
+        <h4>Акции</h4>
+        <label class="filter-opt"><input type="checkbox" id="only-sale"><span>Только со скидкой</span></label>
+      </div>
+      <div class="filter-block"><button class="btn btn--outline btn--sm btn--block" id="reset-filters"><span>Сбросить фильтры</span></button></div>
+    </aside>
+
+    <div>
+      <div class="shop-toolbar reveal">
+        <span class="count" id="result-count">Найдено: 0</span>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <div class="shop-search"><input id="shop-search" type="search" placeholder="Поиск по каталогу"><button aria-label="Найти">⌕</button></div>
+          <select id="sort-select" aria-label="Сортировка">
+            <option value="popular">Сначала популярные</option>
+            <option value="price-asc">Сначала дешёвые</option>
+            <option value="price-desc">Сначала дорогие</option>
+            <option value="rating">По рейтингу</option>
+          </select>
+        </div>
+      </div>
+      <div class="product-grid" id="shop-grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a><p>Интернет-магазин комплектующих ПК. Прототип создан в рамках практической работы №6 на платформе WordPress с WooCommerce.</p><form class="newsletter" data-toast><input type="email" required placeholder="Ваш e-mail для новостей"><button type="submit">→</button></form></div>
+    <div><h4>Магазин</h4><ul><li><a href="shop.html">Каталог товаров</a></li><li><a href="shop.html?cat=gpu">Видеокарты</a></li><li><a href="shop.html?cat=cpu">Процессоры</a></li><li><a href="shop.html?cat=ram">Оперативная память</a></li><li><a href="cart.html">Корзина</a></li></ul></div>
+    <div><h4>Информация</h4><ul><li><a href="about.html">О нас</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="report.html">Отчёт по практике</a></li><li><a href="checkout.html">Оформление заказа</a></li></ul></div>
+    <div><h4>Контакты</h4><ul class="footer-contact"><li>Телефон: +7 (3902) 00-11-22</li><li>E-mail: info@jelezo.store</li><li>Адрес: г. Абакан, ул. Некрасова, 16, цокольный этаж</li><li>Режим работы: пн–сб, 9:00–19:00</li></ul></div>
+  </div>
+  <div class="footer-watermark" aria-hidden="true">ЖЕЛЕЗО</div>
+  <div class="container footer-bottom"><span>© 2026 ЖЕЛЕЗО.STORE · Учебный проект · Практическая работа №6</span><span>Фотографии комплектующих: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></span></div>
+</footer>
+
+<div class="modal" id="success-modal"><div class="modal-box"><div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div><h2 id="modal-title">Готово</h2><p id="modal-text"></p><button class="btn" data-close-modal><span>Вернуться в магазин</span></button></div></div>
+<div id="toast-wrap" class="toast-wrap"></div>
+<button id="toTop" aria-label="Наверх">↑</button>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

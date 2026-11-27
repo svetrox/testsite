@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Отчёт по практической работе №6 — создание интернет-магазина комплектующих ПК на WordPress и WooCommerce.">
+<title>Отчёт по практике №6 — ЖЕЛЕЗО.STORE</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="preloader"><div class="pre-logo">ЖЕЛЕЗО<span>.STORE</span></div><div class="pre-bar"><i></i></div><div class="pre-text">Загрузка отчёта</div></div>
+<div id="progress"></div><div id="cursor"></div>
+
+<header class="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a>
+    <nav class="nav">
+      <a href="index.html">Главная</a><a href="shop.html">Магазин</a><a href="shop.html?cat=gpu">Каталог</a>
+      <a href="about.html">О нас</a><a href="report.html">Отчёт по практике</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="shop.html" class="icon-btn" aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+      <a href="cart.html" class="icon-btn" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h9.8l2-8H7M9 20h.01M18 20h.01" stroke-linecap="round"/></svg><span class="cart-count">0</span></a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Главная</a><a href="shop.html">Магазин</a><a href="about.html">О нас</a>
+  <a href="report.html">Отчёт по практике</a><a href="contacts.html">Контакты</a><a href="cart.html">Корзина</a>
+</div>
+
+<main>
+  <section class="page-hero" data-label="ОТЧЁТ">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">Главная</a><span class="sep">/</span><span>Отчёт по практике №6</span></div>
+      <h1>Отчёт по работе №6</h1>
+      <p>Создание интернет-магазина на платформе WordPress с использованием WooCommerce. Тема магазина — комплектующие для ПК.</p>
+    </div>
+  </section>
+
+  <div class="container section">
+    <div class="report-intro reveal">
+      <div class="section-label">Тема и цель</div>
+      <h2 class="section-title" style="margin-bottom:26px">«ЖЕЛЕЗО.STORE» — <em>магазин комплектующих</em></h2>
+      <p>Цель работы: освоить основные этапы создания современного интернет-магазина — от установки WordPress и выбора темы до настройки каталога товаров и приёма платежей.</p>
+      <p>Тема выбрана потому, что комплектующие ПК — востребованный сегмент с большим количеством характеристик и вариантов. Это позволяет в полной мере продемонстрировать возможности WooCommerce: категории, атрибуты, вариации, метки, корзину, оформление заказа и доставку.</p>
+      <p>Конечный результат — полностью функционирующий прототип магазина с каталогом из 15 товаров в 8 категориях, корзиной, оформлением заказа и базовой SEO-оптимизацией.</p>
+    </div>
+
+    <div class="section-head reveal">
+      <div><div class="section-label">Этапы работы</div><h2 class="section-title">6 модулей <em>практики</em></h2></div>
+      <p class="section-desc">Каждый модуль соответствовал отдельному этапу создания магазина.</p>
+    </div>
+    <div class="module-grid">
+      <div class="module-card reveal"><span class="num">МОДУЛЬ 01</span><h3>Установка WordPress</h3><p>Создание базы данных MySQL, установка CMS, настройка названия сайта и администратора. Создание страниц «Главная», «О нас», «Контакты» и настройка статической главной.</p></div>
+      <div class="module-card reveal" data-delay="1"><span class="num">МОДУЛЬ 02</span><h3>Внешний вид магазина</h3><p>Выбор e-commerce темы, настройка логотипа, цветовой схемы, основного меню и виджета поиска через Настройщик WordPress.</p></div>
+      <div class="module-card reveal" data-delay="2"><span class="num">МОДУЛЬ 03</span><h3>Установка WooCommerce</h3><p>Установка и активация плагина, запуск мастера настроек, выбор валюты (рубли), типа товаров и создание системных страниц магазина.</p></div>
+      <div class="module-card reveal"><span class="num">МОДУЛЬ 04</span><h3>Наполнение каталога</h3><p>Создание категорий, атрибутов и вариаций товаров, загрузка изображений, меток (тегов) и карточек комплектующих с ценами и характеристиками.</p></div>
+      <div class="module-card reveal" data-delay="1"><span class="num">МОДУЛЬ 05</span><h3>Оплата и доставка</h3><p>Настройка шлюзов Bank Transfer (BACS) и Cash on delivery, создание зоны доставки и методов «бесплатная» и «платная» доставка, тестовый заказ.</p></div>
+      <div class="module-card reveal" data-delay="2"><span class="num">МОДУЛЬ 06</span><h3>SEO и презентация</h3><p>Настройка SEO-заголовков и мета-описаний, проверка страниц и меню, подготовка отчёта со скриншотами и выводами.</p></div>
+    </div>
+
+    <div class="section-head reveal">
+      <div><div class="section-label">Скриншоты</div><h2 class="section-title">Ключевые <em>страницы</em></h2></div>
+      <p class="section-desc">Интерфейсы, которые были созданы и настроены в ходе практической работы.</p>
+    </div>
+    <div class="screens">
+      <figure class="screen reveal"><div class="shot"><b>ГЛАВНАЯ</b><img src="assets/img/pc-interior.jpg" alt="Главная страница" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.35);z-index:0"></div><figcaption>Главная страница</figcaption></figure>
+      <figure class="screen reveal" data-delay="1"><div class="shot"><b>ТОВАР</b><img src="assets/img/gpu-rtx3070.jpg" alt="Страница товара" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(.35);z-index:0"></div><figcaption>Страница товара</figcaption></figure>
+      <figure class="screen reveal" data-delay="2"><div class="shot"><b>КАТЕГОРИЯ</b><img src="assets/img/mb-rog-z690.jpg" alt="Страница категории" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.35);z-index:0"></div><figcaption>Страница категории</figcaption></figure>
+      <figure class="screen reveal" data-delay="3"><div class="shot"><b>КОРЗИНА</b><img src="assets/img/ssd-samsung980.jpg" alt="Корзина" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:grayscale(1) brightness(.35);z-index:0"></div><figcaption>Корзина и оформление</figcaption></figure>
+    </div>
+
+    <div class="section-head reveal">
+      <div><div class="section-label">Каталог</div><h2 class="section-title">Товары и <em>категории</em></h2></div>
+    </div>
+    <table class="report-table reveal">
+      <thead><tr><th>Категория</th><th>Товары</th><th>Кол-во</th><th>Атрибуты / метки</th></tr></thead>
+      <tbody>
+        <tr><td>Видеокарты</td><td>MSI RTX 3070, PNY RTX 5060 Ti</td><td>2</td><td>Объём памяти, «новинка», «игровая»</td></tr>
+        <tr><td>Процессоры</td><td>AMD Ryzen 9 7900X, 9950X</td><td>2</td><td>Комплектация BOX/OEM, «топ»</td></tr>
+        <tr><td>Оперативная память</td><td>Corsair DDR4 16 ГБ, DDR4 16 ГБ</td><td>2</td><td>Объём модуля, «бюджет», «комплект»</td></tr>
+        <tr><td>Материнские платы</td><td>ASUS ROG STRIX Z690-A, ASRock A320M-DVS</td><td>2</td><td>Сокет, форм-фактор</td></tr>
+        <tr><td>Накопители</td><td>Samsung 980 PRO 1 ТБ</td><td>1</td><td>Объём, «распродажа»</td></tr>
+        <tr><td>Охлаждение</td><td>Cooler Master Hyper 212 EVO, Noctua NH-D15</td><td>2</td><td>Тип кулера, «тихий»</td></tr>
+        <tr><td>Блоки питания</td><td>Модульный БП 850 Вт 80+ Gold</td><td>1</td><td>Мощность, «модульный»</td></tr>
+        <tr><td>Корпуса и периферия</td><td>Kolink Observatory RGB, клавиатура, монитор EIZO</td><td>3</td><td>Подсветка, «периферия»</td></tr>
+      </tbody>
+    </table>
+
+    <div class="section-head reveal">
+      <div><div class="section-label">Настройки</div><h2 class="section-title">Оплата и <em>доставка</em></h2></div>
+    </div>
+    <div class="module-grid reveal" style="grid-template-columns:repeat(2,1fr);margin-bottom:80px">
+      <div class="module-card"><span class="num">ПЛАТЕЖИ</span><h3>Bank Transfer + COD</h3><p>Включены платежный шлюз банковского перевода (BACS) с описанием реквизитов и оплата при доставке (Cash on delivery). Оба способа доступны на странице оформления заказа.</p></div>
+      <div class="module-card"><span class="num">ДОСТАВКА</span><h3>Зона «Россия»</h3><p>Создана зона доставки с двумя методами: бесплатная доставка для заказов от 2 000 ₽ и платная доставка с фиксированной стоимостью 300 ₽. Тестовый заказ успешно оформлен и получил статус «Выполнен».</p></div>
+    </div>
+
+    <div class="section-head reveal">
+      <div><div class="section-label">Контрольные вопросы</div><h2 class="section-title">Ответы на <em>вопросы</em></h2></div>
+    </div>
+    <div class="accordion">
+      <div class="acc-item"><button class="acc-head"><span>В чём разница между записью и страницей в WordPress?</span><i>+</i></button><div class="acc-body"><p>Запись (Post) — это материал блога, который участвует в ленте, имеет автора, дату, категории и теги. Страница (Page) — статичный документ (например, «О нас» или «Контакты»), не привязанный к хронологии и не отображается в ленте по умолчанию.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Для чего нужна база данных в WordPress?</span><i>+</i></button><div class="acc-body"><p>В базе данных MySQL хранятся все записи, страницы, товары, категории, настройки темы, пользователи и заказы. WordPress динамически извлекает оттуда данные и формирует страницы сайта.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Что такое виджеты и для чего они используются?</span><i>+</i></button><div class="acc-body"><p>Виджеты — это небольшие блоки контента (поиск, облако тегов, последние записи), которые добавляются в боковую колонку или подвал через раздел «Внешний вид → Виджеты».</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Какую функцию выполняет плагин WooCommerce?</span><i>+</i></button><div class="acc-body"><p>WooCommerce превращает WordPress в полноценный интернет-магазин: добавляет типы «Товары», категории и атрибуты, корзину, оформление заказа, платежные шлюзы и методы доставки.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>В чём разница между категорией и атрибутом товара?</span><i>+</i></button><div class="acc-body"><p>Категория — это способ группировки товаров для навигации (например, «Видеокарты»). Атрибут — это характеристика товара (цвет, объём памяти, размер), которая может использоваться для создания вариаций.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Для чего используются вариативные товары?</span><i>+</i></button><div class="acc-body"><p>Вариации позволяют продавать один товар в нескольких исполнениях (разный объём памяти, цвет, размер) с собственным артикулом, ценой и наличием для каждой комбинации.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Что такое шорткод в WordPress?</span><i>+</i></button><div class="acc-body"><p>Шорткод — это специальный тег в квадратных скобках, например [products], который заменяется на динамический контент (список товаров, форму, галерею) при отображении страницы.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Какова роль мета-описания для SEO?</span><i>+</i></button><div class="acc-body"><p>Мета-описание (description) — это краткое описание страницы в результатах поисковой выдачи. Оно помогает пользователю понять содержание страницы и повышает кликабельность сниппета.</p></div></div>
+      <div class="acc-item"><button class="acc-head"><span>Каковы ключевые этапы запуска интернет-магазина на WordPress?</span><i>+</i></button><div class="acc-body"><p>Установка WordPress и базы данных → выбор и настройка темы → установка WooCommerce → создание категорий, атрибутов и товаров → настройка оплаты и доставки → SEO-оптимизация и тестирование заказа.</p></div></div>
+    </div>
+
+    <div class="reveal" style="border:1px solid #fff;padding:48px;position:relative;overflow:hidden">
+      <div class="section-label">Выводы</div>
+      <h2 class="section-title" style="margin-bottom:22px">Итоги <em>практической работы</em></h2>
+      <p style="color:#bbb;max-width:900px">В ходе работы был создан прототип интернет-магазина комплектующих ПК. Освоен полный цикл: установка CMS, настройка темы, работа с WooCommerce, создание каталога с категориями и атрибутами, настройка способов оплаты и доставки, тестирование оформления заказа и базовая SEO-оптимизация. Дизайн выполнен в чёрно-белом стиле с анимациями, все фотографии комплектующих — реальные изображения. Проект готов к презентации и защите.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:30px"><a class="btn" href="shop.html"><span>Открыть магазин</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--outline" href="contacts.html"><span>Контакты</span></a></div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">Ж</span>ЖЕЛЕЗО<em>.STORE</em></a><p>Интернет-магазин комплектующих ПК. Прототип создан в рамках практической работы №6 на платформе WordPress с WooCommerce.</p><form class="newsletter" data-toast><input type="email" required placeholder="Ваш e-mail для новостей"><button type="submit">→</button></form></div>
+    <div><h4>Магазин</h4><ul><li><a href="shop.html">Каталог товаров</a></li><li><a href="shop.html?cat=gpu">Видеокарты</a></li><li><a href="shop.html?cat=cpu">Процессоры</a></li><li><a href="shop.html?cat=ram">Оперативная память</a></li><li><a href="cart.html">Корзина</a></li></ul></div>
+    <div><h4>Информация</h4><ul><li><a href="about.html">О нас</a></li><li><a href="contacts.html">Контакты</a></li><li><a href="report.html">Отчёт по практике</a></li><li><a href="checkout.html">Оформление заказа</a></li></ul></div>
+    <div><h4>Контакты</h4><ul class="footer-contact"><li>Телефон: +7 (3902) 00-11-22</li><li>E-mail: info@jelezo.store</li><li>Адрес: г. Абакан, ул. Некрасова, 16, цокольный этаж</li><li>Режим работы: пн–сб, 9:00–19:00</li></ul></div>
+  </div>
+  <div class="footer-watermark" aria-hidden="true">ЖЕЛЕЗО</div>
+  <div class="container footer-bottom"><span>© 2026 ЖЕЛЕЗО.STORE · Учебный проект · Практическая работа №6</span><span>Фотографии комплектующих: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a></span></div>
+</footer>
+
+<div class="modal" id="success-modal"><div class="modal-box"><div class="modal-icon"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div><h2 id="modal-title">Готово</h2><p id="modal-text"></p><button class="btn" data-close-modal><span>Вернуться в магазин</span></button></div></div>
+<div id="toast-wrap" class="toast-wrap"></div>
+<button id="toTop" aria-label="Наверх">↑</button>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
